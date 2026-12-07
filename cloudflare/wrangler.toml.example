@@ -1,0 +1,4 @@
+name = "jhts-home-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+# Optional plain-text variables: GITHUB_OWNER and GITHUB_REPO
