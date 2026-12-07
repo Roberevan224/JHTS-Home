@@ -1,0 +1,1 @@
+window.JHTS_CONFIG={apiBase:"",githubOwner:"Roberevan224",githubRepo:"JHTS-Home",localBridgeBase:""};
